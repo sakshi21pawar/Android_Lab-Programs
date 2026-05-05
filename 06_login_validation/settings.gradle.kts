@@ -22,5 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "inputcontrols"
+rootProject.name = "login_validation"
 include(":app")
+ 

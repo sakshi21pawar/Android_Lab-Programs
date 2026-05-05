@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "app_progressbar"
+rootProject.name = "login_rating_progressbar"
 include(":app")
  

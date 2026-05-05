@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "My_first_application"
+rootProject.name = "input_controls"
 include(":app")

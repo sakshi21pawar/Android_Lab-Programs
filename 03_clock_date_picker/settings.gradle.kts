@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Unconverter"
+rootProject.name = "clock_date_picker"
 include(":app")

@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "first_application"
+rootProject.name = "registration_form"
 include(":app")
  

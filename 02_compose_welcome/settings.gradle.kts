@@ -19,5 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "My_first_application"
+rootProject.name = "compose_welcome"
 include(":app")
+ 
